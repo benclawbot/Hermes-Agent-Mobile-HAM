@@ -1,6 +1,6 @@
 # HAM — Hermes Agent Mobile
 
-![Introducing HAM — Hermes Agent Mobile](docs/assets/readme/ham-hero.png)
+![Introducing HAM — Hermes Agent Mobile](assets/project-house-hero.webp)
 
 **HAM (Hermes Agent Mobile)** is an independent, open-source Android client for [Hermes Agent](https://github.com/NousResearch/hermes-agent). The hero artwork above introduces HAM as Android access to a self-hosted Hermes agent.
 
